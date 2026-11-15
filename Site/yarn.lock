@@ -2,7 +2,7 @@
 # yarn lockfile v1
 
 
-"@veupathdb/ortho-site@1.5.32":
-  version "1.5.32"
-  resolved "https://registry.yarnpkg.com/@veupathdb/ortho-site/-/ortho-site-1.5.32.tgz#76fa019186ff3e695f0a071f920596b35eb2bb62"
-  integrity sha512-/o6yfbpD8YSEkY8zzMf9xTdj3A/oxGw5t0LvH7tKqCif7LK3Qnp+5YJAK5QenyuxqjyGcbopRb3tt4lgnBXx8A==
+"@veupathdb/ortho-site@1.5.36":
+  version "1.5.36"
+  resolved "https://registry.yarnpkg.com/@veupathdb/ortho-site/-/ortho-site-1.5.36.tgz#3eccbab082ea757daafcfdbbd17cee7c10657544"
+  integrity sha512-Df52jJSnqN7AMrh6rgpFdHsrlnhfBLGXo8ahdmTncZNtDEKB87VXKyi9vpcC5msVu8StDAY4URgl+74dXHkZRA==
